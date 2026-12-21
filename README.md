@@ -1,3 +1,83 @@
+# IntelliCare 360 – Salesforce Service Automation
+
+## Project Overview
+IntelliCare 360 is a Salesforce Service Cloud project designed for a fictional Patna-based Non-Banking Financial Company (NBFC). It automates customer complaint management, case routing, SLA monitoring and support operations.
+
+## Business Problem
+Customer complaints arrive through email, phone and web channels without consistent routing, resulting in delayed responses and poor visibility into support performance.
+
+## Key Features
+
+- **Case Management:** Three record types – Loan Support, Payment Support and Account Support.
+- **Web-to-Case:** Customer complaint submission through a React/Vite form.
+- **Email-to-Case:** Email-based case creation.
+- **Assignment Rules:** Automated case assignment configuration.
+- **Queues:** Dedicated support queues for different complaint categories.
+- **Omni-Channel:** Agent presence and case routing configuration.
+- **SLA Management:** First Response and Resolution milestones.
+- **Escalation Rules:** Critical case escalation.
+- **Knowledge Management:** 15+ published Knowledge Articles.
+- **Flow Automation:** Customer acknowledgement and follow-up task automation.
+- **Apex Development:** Custom trigger and handler for critical cases.
+- **Bulk Testing:** Test class includes a 200-record bulk test.
+- **Reports and Dashboard:** Open Cases, Escalated Cases, First Contact Resolution and Average Case Resolution Time.
+- **Security:** Agent and Supervisor Permission Sets.
+
+## Technology Stack
+
+- Salesforce Service Cloud
+- Apex Programming
+- Salesforce Flow
+- Lightning Knowledge
+- SOQL
+- React and Vite
+- Salesforce CLI
+- Git and GitHub
+
+## Apex Testing Results
+
+- Test methods: 3
+- Passed: 3
+- Failed: 0
+- Trigger coverage: 100%
+- Handler coverage: 100%
+- Org-wide coverage: 87%
+- Bulk test: 200 records
+
+## Project Structure
+
+```text
+IntelliCare360/
+├── force-app/
+│   └── main/default/
+│       ├── classes/
+│       ├── triggers/
+│       ├── objects/
+│       ├── flows/
+│       └── ...
+├── docs/
+│   ├── IntelliCare360_Project_Documentation.md
+│   └── screenshots/
+├── scripts/
+├── README.md
+└── sfdx-project.json
+```
+
+## Project Documentation
+
+Detailed project documentation and implementation evidence are available in the `docs` folder.
+
+## GitHub Repository
+
+https://github.com/tuhin-mohanta-cse/salesforce_intelli360
+
+## Project Objective
+
+To demonstrate practical Salesforce Service Cloud skills through customer service automation, Apex development, SLA configuration, reporting and role-based access management.
+
+
+
+
 # Salesforce DX Project
 
 Salesforce DX is a development approach that brings source-driven development, team collaboration, and continuous integration to the Salesforce Platform. Instead of working directly in an org through a web browser, you work with metadata as source files in a local DX project, track changes in version control, and deploy through automated processes.
