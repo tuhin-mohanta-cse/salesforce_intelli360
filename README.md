@@ -136,3 +136,20 @@ Transform your ideas into custom Lightning apps that extend CRM workflows direct
 - [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
 - [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
 
+# IntelliCare 360 – Salesforce Service Automation
+
+IntelliCare 360 is a Salesforce Service Cloud automation project developed for a fictional Non-Banking Financial Company (NBFC) based in Patna. The main objective of this project is to improve customer support operations by automating complaint management, case assignment, service-level monitoring and support team activities.
+
+The business problem addressed by this project is that customer complaints arrive through different channels, including email, phone and web, without a consistent routing and tracking process. This can lead to delayed responses, poor case ownership and difficulty monitoring service performance.
+
+To address these challenges, I implemented Salesforce Case Management with three record types: Loan Support, Payment Support and Account Support. Custom Case fields were created to capture complaint categories, severity, customer impact and resolution information. Web-to-Case was integrated with a React/Vite-based customer complaint form, and Email-to-Case was configured for email-based complaint registration. Phone complaints can also be registered manually by support agents.
+
+The project includes dedicated support queues, Case Assignment Rules and Omni-Channel routing configurations to organize and distribute customer support work. Entitlement Management was configured with First Response and Resolution SLA milestones, along with escalation rules for critical cases.
+
+A Knowledge Base containing more than 15 published articles was developed, and suggested articles were enabled on Case records to help agents find relevant solutions. Salesforce Flow was used to automate customer acknowledgement and follow-up task creation.
+
+For custom business logic, I developed an Apex Trigger and Handler that automatically sets the Priority to High and marks a Case as escalated when its severity is Critical. A dedicated Apex test class covers critical cases, non-critical cases and bulk processing of 200 records. The recorded test execution passed all three tests, achieving 100% coverage for the trigger and handler and 87% org-wide coverage.
+
+Finally, I created reports and a Service Performance Dashboard to monitor open cases, escalated cases, first-contact resolution and average case resolution time. Agent and Supervisor permission sets were also configured to demonstrate role-based access.
+
+This project demonstrates my practical understanding of Salesforce Service Cloud, Apex programming, Flow automation, Knowledge Management, SLA configuration, testing, reporting and Git-based project development.
